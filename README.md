@@ -306,6 +306,9 @@ A collection of container related security resources
 ### [Dockerpot](https://www.itinsight.hu/blog/posts/2015-05-04-creating-honeypots-using-docker.html)
 * Fairly old but a great idea for platform to build honeypots
 
+### [Krawl](https://github.com/BlessedRebuS/Krawl)
+* Web honeypot shipped as a container image, with fake login pages and canary tokens
+
 ------------------------------------------------------------------------------------------
 
 
