@@ -107,6 +107,11 @@ A collection of container related security resources
 * Matches components against OSV and distribution advisories, flags end-of-life OS and runtime versions, and prioritises findings using CISA KEV, EPSS and whether a workload is exposed outside the cluster.
 * Imports CycloneDX and SPDX SBOMs and OpenVEX or CycloneDX VEX, and recommends the version to upgrade to for each vulnerable component.
 
+### [shipvet](https://github.com/bradley0710/shipvet)
+* Zero-dependency local-first static security scanner (MIT core CLI, 10-tool read-only MCP server, GitHub Action, and non-root `node:22-alpine` OCI container `ghcr.io/bradley0710/shipvet:1.4.0`).
+* Audits Dockerfiles (`AI-012`: `USER root`, `curl|bash`, unpinned base images), Docker Compose (`IAC-003`: `/var/run/docker.sock` and `privileged: true`), Kubernetes manifests (`IAC-002`: `privileged`, `hostNetwork`, `hostPID`, `hostIPC`, `allowPrivilegeEscalation`, `runAsUser: 0`), Terraform/GitHub Actions (`IAC-001`/`IAC-004`), hardcoded secrets, and 7-ecosystem dependency slopsquatting offline.
+* Generates CycloneDX 1.5 JSON SBOMs, SARIF 2.1.0 Code Scanning uploads, and unified-diff remediation plans (optional Pro reporters) with zero code upload.
+
 ### Commercial solutions
 * [Black Duck Software](https://www.blackducksoftware.com/)
 * [Tenable](https://www.tenable.com/products/tenable-io/container-security) - Includes [FlawCheck](https://www.theregister.com/2016/10/26/tenable_ate_flawcheck_for_devops_enhancement/)
