@@ -107,6 +107,11 @@ A collection of container related security resources
 * Matches components against OSV and distribution advisories, flags end-of-life OS and runtime versions, and prioritises findings using CISA KEV, EPSS and whether a workload is exposed outside the cluster.
 * Imports CycloneDX and SPDX SBOMs and OpenVEX or CycloneDX VEX, and recommends the version to upgrade to for each vulnerable component.
 
+### [suppline](https://github.com/daimoniac/suppline)
+* Open-source (Apache-2.0), self-hosted gate for the third-party images a Kubernetes cluster runs. Mirrors them into your own registry and scans every digest with Trivy, again on an interval and on the day CISA adds one of its CVEs to the KEV catalog.
+* Fails images with critical or known-exploited CVEs or known-malicious packages (ossf/malicious-packages). Exceptions are VEX statements in Git that expire.
+* Signs the verdict, SBOM and vulnerability report with cosign, and generates the Kyverno policies that verify them at admission and point pods at the mirror.
+
 ### Commercial solutions
 * [Black Duck Software](https://www.blackducksoftware.com/)
 * [Tenable](https://www.tenable.com/products/tenable-io/container-security) - Includes [FlawCheck](https://www.theregister.com/2016/10/26/tenable_ate_flawcheck_for_devops_enhancement/)
