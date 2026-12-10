@@ -112,6 +112,10 @@ A collection of container related security resources
 * Fails images with critical or known-exploited CVEs or known-malicious packages (ossf/malicious-packages). Exceptions are VEX statements in Git that expire.
 * Signs the verdict, SBOM and vulnerability report with cosign, and generates the Kyverno policies that verify them at admission and point pods at the mirror.
 
+### [OLEG x402 Tools](https://x402.fored.id)
+* Remote Streamable HTTP MCP server (`/mcp`) and x402 v2 (Base USDC) DevSecOps verification API with zero API-key setup.
+* Single-call GitHub supply-chain & maintenance audits (`/api/repo-audit`, `/api/github-repo-health`, `/api/github-release`), DNS/TLS checks (`/api/dns-tls-audit`), webhook security verification (`/api/webhook-security-audit`), and JSON Schema validation.
+
 ### Commercial solutions
 * [Black Duck Software](https://www.blackducksoftware.com/)
 * [Tenable](https://www.tenable.com/products/tenable-io/container-security) - Includes [FlawCheck](https://www.theregister.com/2016/10/26/tenable_ate_flawcheck_for_devops_enhancement/)
