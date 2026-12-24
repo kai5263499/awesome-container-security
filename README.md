@@ -77,7 +77,7 @@ A collection of container related security resources
 
 ### [Anchore](https://anchore.com/enterprise/)
 * Free image scanning service with a commercial offering similar to Docker Cloud
-* [anchore-cli](https://github.com/anchore/anchore-cli)
+* Open source [Syft](https://github.com/anchore/syft) (SBOM generation) and [Grype](https://github.com/anchore/grype) (vulnerability scanning)
 
 ### [vens](https://github.com/venslabs/vens)
 * Prioritize vulnerabilities by real risk, not just CVSS. Takes a Trivy or Grype scan and scores each CVE based on your system's actual context.
@@ -113,10 +113,7 @@ A collection of container related security resources
 * Signs the verdict, SBOM and vulnerability report with cosign, and generates the Kyverno policies that verify them at admission and point pods at the mirror.
 
 ### Commercial solutions
-* [Black Duck Software](https://www.blackducksoftware.com/)
-* [Tenable](https://www.tenable.com/products/tenable-io/container-security) - Includes [FlawCheck](https://www.theregister.com/2016/10/26/tenable_ate_flawcheck_for_devops_enhancement/)
-* [GrSecurity](https://grsecurity.net/features) - A collection of image hardening tools
-* [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform
+* [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform. Its scanner, [Trivy](https://github.com/aquasecurity/trivy), is open source
 
 ------------------------------------------------------------------------------------------
 
@@ -131,9 +128,7 @@ A collection of container related security resources
 * Compiles shell scripts into obfuscated binaries to protect proprietary build logic and scripts inside container images. (alternative to shc)
   
 ### Commercial solutions
-* [Project Atomic](https://www.projectatomic.io/) - RedHat's complete container solution with strong built-in security
 * [Docker Cloud](https://hub.docker.com) - Continuous scanning of images along with a trust mechanism
-- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ------------------------------------------------------------------------------------------
 
@@ -202,10 +197,12 @@ A collection of container related security resources
 * Experimental coding-agent sandbox using per-session Linux VMs via Apple's container on Apple-silicon Macs, or Docker/Podman containers (shared host kernel on Linux). Runs on project copies, using copy-on-write where supported, and offers diff review and selective apply.
 * Locked mode uses a destination-allowlist proxy; the Apple backend adds a guest firewall. Docker/Podman sessions share an internal network and unauthenticated proxy sidecars, allowing concurrent sessions to use each other's proxy policies. Credentials remain accessible to the agent and runtime, allowed destinations can receive project data, and open mode disables filtering.
 
+### [KubeStellar Console](https://github.com/kubestellar/console)
+* Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
+
 ### Commercial solutions
-* [StakRox](https://www.stackrox.com/) - Container security solution with adaptive threat protection
-* [NeuVector](https://neuvector.com/) - Continuous network security
-* [TwistLock]( https://www.paloaltonetworks.com/prisma/cloud) - Network activity profiling
+* [StackRox](https://github.com/stackrox/stackrox) - Container security solution with adaptive threat protection. Open source upstream of Red Hat Advanced Cluster Security
+* [NeuVector](https://github.com/neuvector/neuvector) - Continuous network security. Open source; commercial support from SUSE
 
 ------------------------------------------------------------------------------------------
 
