@@ -112,6 +112,9 @@ A collection of container related security resources
 * Fails images with critical or known-exploited CVEs or known-malicious packages (ossf/malicious-packages). Exceptions are VEX statements in Git that expire.
 * Signs the verdict, SBOM and vulnerability report with cosign, and generates the Kyverno policies that verify them at admission and point pods at the mirror.
 
+### [peek-quantum](https://github.com/xmpuspus/peek-quantum)
+* Checks whether common tools inside a container image, such as curl, git and Python, offer post-quantum key exchange when they connect. One shell file, also a GitHub Action.
+
 ### Commercial solutions
 * [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform. Its scanner, [Trivy](https://github.com/aquasecurity/trivy), is open source
 
