@@ -203,6 +203,9 @@ A collection of container related security resources
 ### [KubeStellar Console](https://github.com/kubestellar/console)
 * Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
+### [AgentVault](https://github.com/ofraMesseJ/AgentVault)
+* Local-first MIT Python AI agent containment runtime with approval tickets, strict SANDBOX_MODE argv-only execution, AST Python sandboxing, SSRF checks, kill switch, and hardened Docker Compose baseline.
+
 ### Commercial solutions
 * [StackRox](https://github.com/stackrox/stackrox) - Container security solution with adaptive threat protection. Open source upstream of Red Hat Advanced Cluster Security
 * [NeuVector](https://github.com/neuvector/neuvector) - Continuous network security. Open source; commercial support from SUSE
