@@ -203,6 +203,9 @@ A collection of container related security resources
 ### [KubeStellar Console](https://github.com/kubestellar/console)
 * Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
+### [Sockguard](https://github.com/CodesWhat/sockguard)
+* Default-deny Docker socket proxy that filters API calls by method and path, inspects request bodies and writes JSON audit logs.
+
 ### Commercial solutions
 * [StackRox](https://github.com/stackrox/stackrox) - Container security solution with adaptive threat protection. Open source upstream of Red Hat Advanced Cluster Security
 * [NeuVector](https://github.com/neuvector/neuvector) - Continuous network security. Open source; commercial support from SUSE
