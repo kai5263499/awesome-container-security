@@ -123,6 +123,9 @@ A collection of container related security resources
 ### [HimitsuShell](https://github.com/HimitsuShell/HimitsuShell)
 * Compiles shell scripts into obfuscated binaries to protect proprietary build logic and scripts inside container images. (alternative to shc)
 
+### [MOTSELL Compose Check](https://github.com/motsell/compose-check)
+* Offline Docker Compose migration checklist and normalized JSON comparison CLI for catching volume prefix, bind-mount, and port drift before moving hosts
+
 ### Commercial solutions
 * [Docker Hub](https://hub.docker.com) - Image registry with a free tier, image signing (Docker Content Trust) and vulnerability scanning
 
