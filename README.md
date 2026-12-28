@@ -108,6 +108,9 @@ A collection of container related security resources
 ### [peek-quantum](https://github.com/xmpuspus/peek-quantum)
 * Checks whether common tools inside a container image, such as curl, git and Python, offer post-quantum key exchange when they connect. One shell file, also a GitHub Action.
 
+### [Docker K8s Security MCP](https://github.com/R7lab/docker-k8s-security-mcp)
+* Zero-dependency, offline Python stdlib auditor and MCP server (MIT) for Dockerfiles, Docker Compose files, and Kubernetes manifests with secret redaction and SARIF 2.1.0 output.
+
 ### Commercial solutions
 * [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform. Its scanner, [Trivy](https://github.com/aquasecurity/trivy), is open source
 
