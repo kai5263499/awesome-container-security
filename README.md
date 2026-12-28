@@ -108,6 +108,11 @@ A collection of container related security resources
 ### [peek-quantum](https://github.com/xmpuspus/peek-quantum)
 * Checks whether common tools inside a container image, such as curl, git and Python, offer post-quantum key exchange when they connect. One shell file, also a GitHub Action.
 
+### [Vulnerability in a Box (VIB)](https://github.com/matijazezelj/vib)
+* Open-source (MIT), self-hosted Docker Compose stack that scans the images of running containers with Trivy on a schedule, on one or more Docker hosts, and stores the results in VictoriaMetrics.
+* Grafana dashboard with the severity trend, vulnerabilities per image, critical and high CVEs linked to NVD, and images whose last scan failed.
+* The scanner mounts the Docker socket by default, which is equivalent to root on the host. It can use a remote daemon or a restricted Docker API proxy instead.
+
 ### Commercial solutions
 * [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform. Its scanner, [Trivy](https://github.com/aquasecurity/trivy), is open source
 
