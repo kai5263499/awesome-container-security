@@ -128,6 +128,9 @@ A collection of container related security resources
 ### [HimitsuShell](https://github.com/HimitsuShell/HimitsuShell)
 * Compiles shell scripts into obfuscated binaries to protect proprietary build logic and scripts inside container images. (alternative to shc)
 
+### [Fixing Dockerfile Shell Injection in Baseten Truss](https://hackerbane.com/case-studies/baseten-truss-dockerfile-injection)
+* Case study and interactive Dockerfile diff covering build-time command injection from unescaped `external_data` download URLs in Jinja-rendered Dockerfiles and the two merged fixes (PRs #2616 and #2627).
+
 ### Commercial solutions
 * [Docker Hub](https://hub.docker.com) - Image registry with a free tier, image signing (Docker Content Trust) and vulnerability scanning
 
