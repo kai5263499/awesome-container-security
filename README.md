@@ -113,6 +113,10 @@ A collection of container related security resources
 * Grafana dashboard with the severity trend, vulnerabilities per image, critical and high CVEs linked to NVD, and images whose last scan failed.
 * The scanner mounts the Docker socket by default, which is equivalent to root on the host. It can use a remote daemon or a restricted Docker API proxy instead.
 
+### [qnsqy-cbom](https://github.com/quantumsequrity/qnsqy-cbom)
+* Open-source (Apache-2.0) command line scanner that lists the cryptography inside a container image: libraries, keys, certificates, settings, code and compiled programs, with the layer and the file. It reads the output of `docker save` and works offline.
+* Says what is classical, weak or post-quantum already, and writes a Cryptography Bill of Materials (CBOM) in CycloneDX or SPDX, or SARIF.
+
 ### Commercial solutions
 * [Aqua](https://www.aquasec.com/) - Full lifecycle container security management platform. Its scanner, [Trivy](https://github.com/aquasecurity/trivy), is open source
 
