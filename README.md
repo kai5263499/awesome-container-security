@@ -360,3 +360,5 @@ A collection of container related security resources
 ### [Podman Checkpoint CVE: How a Sandbox Bypass Works](https://devtoolhub.com/podman-checkpoint-cve-sandbox-bypass/)
 ### [Docker vs. Podman vs. Plain systemd: The Choice Is Who Holds Root](https://www.grep.tips/articles/docker-vs-podman-vs-systemd)
 * Compares Docker's root daemon and docker group, rootless and daemonless Podman with Quadlet, and systemd-nspawn by who holds root and what each gives up
+### [Paranoia Is Baseline Now: Security in the AI Era](https://depot.dev/blog/paranoia-is-baseline-now)
+* Sorts Linux kernel hardening steps by what each one costs, using five 2026 local privilege escalation bugs as examples
