@@ -122,6 +122,9 @@ A collection of container related security resources
 
 ------------------------------------------------------------------------------------------
 
+### [BloodVessel](https://github.com/z99wE/BloodVessel)
+* Native container engine written in the Blood language that verifies OCI image artifacts by canonical SHA-256 digest and size, keeps a content-addressed blob store that re-hashes on every read, and assembles verified rootfs bundles — one ~0.8 MB static binary, no daemon.
+
 ## Build Management
 
 ------------------------------------------------------------------------------------------
